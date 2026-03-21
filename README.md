@@ -1,5 +1,36 @@
-STEPS TO GET BACK ON THE MERN
+__________________________________________________________________________________________________________________________________
+## 🚧 Project Status — In Progress
 
+### ✅ Completed
+- Project setup (React + Vite + Express + MongoDB)
+- All 6 MongoDB schemas designed
+- Auth system (Register, Login, JWT, Middleware)
+- Product API (CRUD operations)
+- Home page UI
+- Products listing page
+- Product detail page
+- Login & Register pages
+
+### ⏳ In Progress
+- Cart (frontend + backend)
+- Checkout flow
+- Order management
+- Impact tracker (trees + CO2 per order)
+
+### 📋 Pending
+- Buyer dashboard
+- Seller dashboard
+- Admin panel
+- Deployment
+
+## 🛠 Tech Stack
+- Frontend: React + Vite + Tailwind CSS
+- Backend: Node.js + Express
+- Database: MongoDB Atlas
+- Auth: JWT + bcryptjs
+- State: Zustand
+___________________________________________________________________________________________________________________________________
+PHASES OF THE PROJECT
 Phase 1 — Warm Up
 Project setup, folder structure, connect React to Express, one test API call working end to end.
 Phase 2 — Schema Design (this deserves its own phase)
@@ -14,7 +45,7 @@ Phase 6 — Dashboards
 Buyer dashboard, Impact tracker, Seller dashboard, Add product form.
 Phase 7 — Admin + Deploy
 Admin panel, responsiveness, optimization, deployment.
-
+___________________________________________________________________________________________________________________________________
 create is the keyword that tells npm to scaffold a new project
            
                            PHASE 1
@@ -57,4 +88,4 @@ Middleware is a checkpoint — verifyToken checks JWT before allowing access to 
 Flow: Register → hash password → save to DB. Login → compare password → generate JWT → send token
 
 
-                                     PHASE 4
+                                  
